@@ -4,10 +4,9 @@
 TODO: add website (make website)
 TODO: make prettier? idk man
 -->
+Backend developer and security researcher from Finland. I work mostly with Java, Python, C and Clojure.
 
 # About Me:
-- Finnish hobbyist backend developer and a cybersecurity enjoyer
-- Somewhat experienced in Java, C, Lisp, and Python
 - Christ is Lord!
 - I use Arch Linux, btw
 - 日本語を勉強している
