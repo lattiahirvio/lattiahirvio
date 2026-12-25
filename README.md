@@ -7,8 +7,14 @@ TODO: make prettier? idk man
 Backend developer and security researcher from Finland. I work mostly with Java, Python, C and Clojure.
 
 Christ is Lord!
+
+
 I use Arch Linux, btw
+
+
 日本語を勉強している
+
+
 大阪が大好き
 
 Contact me at `lattiahirvio [at] proton.me` for any business inquiries and other such communication.
